@@ -115,3 +115,5 @@ dmypy.json
 # SQLite
 *.db
 *.db-journal
+
+gemini.md
